@@ -4,5 +4,5 @@ Biblioteca criada para implementar vários tipos básicos de dados comumente usa
 Para cada tipo é construída uma estrutura que contém as propriedades e métodos necessários para representar/manipular o tipo que ele representa.<br>
 Estão implementados os seguintes tipos:
 * [Cadastro de Pessoa Física (CPF)](https://github.com/Civil-SOFT/DataTypes/wiki/CPF---Vis%C3%A3o-Geral);<br>
-[Métodos]
+[Métodos](https://github.com/Civil-SOFT/DataTypes/wiki/CPF---M%C3%A9todos)
 * Cadastro Nacional de Pessoa Jurídica (CNPJ).
