@@ -6,6 +6,7 @@
 1. <a name="string_cpf"></a><code>class operator Implicit(ACPF: AnsiString): TCPF; overload;</code><br>
 ***Valor***: TCPF.<br>
 ***Exceções***: classe ECPF, código(s): ceStringCPFInvalida.<br>
+A string fornecida para este operador de conversão deve ser o CPF completo, inclusive com os dois dígitos verificadores. Internamente é feito o cálculo dos dígitos que corresponde ao número do CPF, que posteriormente irá ser comparado com os dígitos fornecidos. Se não coincidirem, uma exceção é lançada.
 2. <a name="cpf_string"></a><code>class operator Implicit(ACPF: TCPF): AnsiString; overload;</code><br>
 ***Valor***: AnsiString.<br>
 ***Exceções***: nenhuma.<br>
