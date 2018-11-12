@@ -26,7 +26,7 @@ end;
 2. <a name="digito"></a><code>function Digito: AnsiString; inline;</code><br>
 ***Acesso***: somente leitura.<br>
 ***Valor***: string contendo apenas os dois dígitos verificadores do CPF.<br>
-***Exceções***: nenhuma;
+***Exceções***: nenhuma.<br>
 Ex.:<br>
 ```
 var
@@ -37,7 +37,7 @@ begin
 end;
 ```
 ***
-3. <a name="formatado"></a><code>function Formatado: AnsiString;</code>
+3. <a name="formatado"></a><code>function Formatado: AnsiString;</code><br>
 ***Acesso***: somente leitura.<br>
 ***Valor***: string contendo o CPF devidamente formatado para exibição.<br>
 ***Exceções***: nenhuma.<br>
