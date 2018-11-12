@@ -1,4 +1,8 @@
-1. `class function ValidarCPF(ACPF: AnsiString): Boolean; static;`<br>
+## Índice
+1. <a href="#validarcpf">ValidarCPF</a>
+2. <a href="#extrair">Extrair</a>
+###
+1. <a name="validarcpf"></a><code>class function ValidarCPF(ACPF: AnsiString): Boolean; static;</code><br>
 <code>ACPF</code>: string com conteúdo para validação;<br>
 ***Resultado***: true o conteúdo é válido.<br>
 ***Exceções***: nenhuma<br>
@@ -15,7 +19,7 @@ begin
 end;
 ```
 ***
-2. `class function Extrair(ATexto: AnsiString; out AResultado: TDadosExtraidosArray): Integer; static;`<br>
+2. <a name="extrair"></a>`class function Extrair(ATexto: AnsiString; out AResultado: TDadosExtraidosArray): Integer; static;`<br>
 <code>ATexto</code>: string cujo conteúdo deverá ser pesquisado;<br>
 <code>AResutado</code>: armazena estruturas do tipo TDadosExtraidosRec, que armazenam dados de um CPF individual que foi encontrado;<br>
 ***Resultado***: número de CPFs que foram encontrados na string.<br>
