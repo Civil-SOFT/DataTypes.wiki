@@ -9,6 +9,7 @@ var
   blnValido: Boolean;
 begin
   blnValido := TCPF.ValidarCPF('12345678900'); // Válido
+  blnValido := TCPF.ValidarCPF('123.456.789-00'); // Válido
   blnValido := TCPF.ValidarCPF('123.456789-00'); // Inválido
 end;
 ```
