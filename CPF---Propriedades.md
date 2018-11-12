@@ -45,7 +45,7 @@ begin
 end;
 ```
 ***
-4. function Estado: TEstadoArray;
+4. function Estado: TEstadoArray;<br>
 ***Acesso***: somente leitura.<br>
 ***Valor***: lista com o(s) estado(s) onde o CPF foi(pode ter sido) expedido.<br>
 ***Exceções***: nenhuma.<br>
