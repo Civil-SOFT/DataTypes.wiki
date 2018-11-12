@@ -1,8 +1,14 @@
-1. <code>property Numero: AnsiString;</code><br>
+## Índice
+1. <a href="#numero">Número</a>
+2. <a href="#digito">Dígito</a>
+3. <a href="#formatado">Formatado</a>
+4. <a href="#estado">Estado</a>
+####
+1. <a name="numero"></a><code>property Numero: AnsiString;</code><br>
 ***Acesso***: leitura/gravação.<br>
-***Valor***: o número do CPF representado pela estrutura. O número representado por esta propriedade não contém o dígito verificador. Caso seu valor seja alterado, o dígito é automaticamente calculado e alterado internamente para refletir o novo número, caso um valor seja atribuído a propriedade.<br>
+***Valor***: o número do CPF representado pela estrutura.<br>
 ***Exceções***: classe ECPF, código(s): ceStringCPFInvalida.<br>
-<b>IMPORTANTE</b>: TCPF possui operadores de conversão implícita para que possa receber diretamente uma string como valor. Existe uma diferença entre usar esta conversão e a propriedade TCPF.Numero: a string passada diretamente para uma variável do tipo TCPF <b>deverá conter os dígitos verificadores</b>, e uma validação interna deste é realizada, gerando uma exceção caso esta falhe. A propriedade aqui descrita <b>não deve receber o dígito verificador</b>, pois estes serão calculados e atualizados.<br>
+O número representado por esta propriedade não contém o dígito verificador. Caso seu valor seja alterado, o dígito é automaticamente calculado e alterado internamente para refletir o novo número, caso um valor seja atribuído a propriedade.<br><b>IMPORTANTE</b>: TCPF possui operadores de conversão implícita para que possa receber diretamente uma string como valor. Existe uma diferença entre usar esta conversão e a propriedade TCPF.Numero: a string passada diretamente para uma variável do tipo TCPF <b>deverá conter os dígitos verificadores</b>, e uma validação interna deste é realizada, gerando uma exceção caso esta falhe. A propriedade aqui descrita <b>não deve receber o dígito verificador</b>, pois estes serão calculados e atualizados.<br>
 Ex.:
 ```
 var
@@ -17,7 +23,7 @@ begin
 end;
 ```
 ***
-2. <code>function Digito: AnsiString; inline;</code><br>
+2. <a name="digito"></a><code>function Digito: AnsiString; inline;</code><br>
 ***Acesso***: somente leitura.<br>
 ***Valor***: string contendo apenas os dois dígitos verificadores do CPF.<br>
 ***Exceções***: nenhuma;
@@ -31,7 +37,7 @@ begin
 end;
 ```
 ***
-3. function Formatado: AnsiString;
+3. <a name="formatado"></a><code>function Formatado: AnsiString;</code>
 ***Acesso***: somente leitura.<br>
 ***Valor***: string contendo o CPF devidamente formatado para exibição.<br>
 ***Exceções***: nenhuma.<br>
@@ -45,7 +51,7 @@ begin
 end;
 ```
 ***
-4. function Estado: TEstadoArray;<br>
+4. <a name="estado"></a><code>function Estado: TEstadoArray;</code><br>
 ***Acesso***: somente leitura.<br>
 ***Valor***: lista com o(s) estado(s) onde o CPF foi(pode ter sido) expedido.<br>
 ***Exceções***: nenhuma.<br>
