@@ -1,6 +1,6 @@
 1. `class function ValidarCPF(ACPF: AnsiString): Boolean; static;`<br>
 <code>ACPF</code>: string com conteúdo para validação;<br>
-<code>Resultado</code>: true o conteúdo é válido.<br>
+<code>**Resultado**</code>: true o conteúdo é válido.<br>
 Verifica se a string passada ao método contém um número de CPF válido. Esta validação consistem em determinar se o conteúdo da string contém apenas dígitos válidos, se a quantidade deles está correta (11 ou 14) e se os dois últimos dígitos (dígito verificador) estão corretos.<br>
 A string pode ou não conter dígitos de formatação, mas a inclusão destes dígitos não pode ser parcial.<br>
 Ex.:<br>
@@ -14,6 +14,9 @@ end;
 ```
 ***
 2. `class function Extrair(ATexto: AnsiString; out AResultado: TDadosExtraidosArray): Integer; static;`<br>
+<code>ATexto</code>: string cujo conteúdo deverá ser pesquisado;<br>
+<code>AResutado</code>: armazena estruturas do tipo TDadosExtraidosRec, que armazenam dados de um CPF individual que foi encontrado;<br>
+<code>**Resultado**</code>: número de CPFs que foram encontrados na string.<br>
 Realiza busca em uma string e obtém todos os número de CPF nele contidos, preenchendo AResultado com os dados obtidos.<br>
 Ex.:<br>
 ```
