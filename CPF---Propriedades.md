@@ -3,7 +3,7 @@
 2. <a href="#digito">Dígito</a>
 3. <a href="#formatado">Formatado</a>
 4. <a href="#estado">Estado</a>
-####
+***
 1. <a name="numero"></a><code>property Numero: AnsiString;</code><br>
 ***Acesso***: leitura/gravação.<br>
 ***Valor***: o número do CPF representado pela estrutura.<br>
