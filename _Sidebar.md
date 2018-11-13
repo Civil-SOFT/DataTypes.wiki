@@ -2,6 +2,7 @@
 * [CPF](https://github.com/Civil-SOFT/DataTypes/wiki/CPF---Vis%C3%A3o-Geral)<br>
 [Propriedades](https://github.com/Civil-SOFT/DataTypes/wiki/CPF---Propriedades)<br>
 [Métodos](https://github.com/Civil-SOFT/DataTypes/wiki/CPF---M%C3%A9todos)<br>
-[Operadores](https://github.com/Civil-SOFT/DataTypes/wiki/CPF---Operadores)
+[Operadores](https://github.com/Civil-SOFT/DataTypes/wiki/CPF---Operadores)<br>
+[Constantes](https://github.com/Civil-SOFT/DataTypes/wiki/CPF---Constantes)
 * [CNPJ](https://github.com/Civil-SOFT/DataTypes/wiki/CNPJ---Vis%C3%A3o-Geral)
 
