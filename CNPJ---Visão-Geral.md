@@ -8,4 +8,5 @@ Nela estão contidas ferramentas para:
 1. Validar o número do CNPJ contido em uma string;
 2. Converter uma string em um tipo TCNPJ;
 3. Obter o dígito verificador do CNPJ a partir do número;
-4. Obter o CNPJ formatado.
+4. Obter o CNPJ formatado;
+5. Obter o número da filial.
