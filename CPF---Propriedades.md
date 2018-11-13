@@ -1,5 +1,5 @@
 ## Índice
-1. <a href="#numero">Número</a>
+1. <a href="#numero">Numero</a>
 2. <a href="#digito">Dígito</a>
 3. <a href="#formatado">Formatado</a>
 4. <a href="#estado">Estado</a>
