@@ -1,5 +1,4 @@
 ### CPF
-
 O Cadastro de Pessoa Física é representado pela estrutura TCPF.
 
 `TCPF = record`
