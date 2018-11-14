@@ -3,6 +3,7 @@
 2. <a href="#filial">Filial</a>
 3. <a href="#filialcomostring">FilialComoString</a>
 4. <a href="#digito">Digito</a>
+5. <a href="#formatado">Formatado</a>
 ***
 1. <a name="numero"></a><code>property Numero: AnsiString</code><br>
 ***Acesso***: leitura e gravação.<br>
@@ -66,5 +67,18 @@ var
 begin
   cnpj := '12345678000195';
   Writeln(cnpj.Digito); // Imprime 95
+end;
+```
+***
+5. <a name="formatado"></a><code>function Formatado: AnsiString;</code><br>
+***Acesso***: somente leitura.<br>
+***Valor***: string contendo o número do CNPJ completo no formato 00.000.000/0000-00.
+***Exceções***: nenhuma.<br>
+```
+var
+  cnpj: TCNPJ;
+begin
+  cnpj := '12345678000195';
+  Writeln(cnpj.Formatado); // Imprime 12.345.678/0001-95
 end;
 ```
