@@ -21,7 +21,7 @@ end;
 ***Valor***: estrutura CNPJ com os dados contidos em <code>ACNPJ</code>.<br>
 ***Exceções***: class: ECNPJ, código(s): ceStringCNPJInvalida.<br>
 A string passada deve conter o <b>CNPJ completo, inclusive o dígito verificador</b>.<br>
-Os caracteres de formatação podem ou não estar presentes, mas se estiverem, não podem ser incompletos, ou a string é considerada inválida e uma exceção é lançada.
+Os caracteres de formatação podem ou não estar presentes, mas se estiverem, não podem ser incompletos, ou a string é considerada inválida e uma exceção é lançada.<br>
 Ex.:<br>
 ```
 var
@@ -29,7 +29,7 @@ var
 begin
   cnpj := '123456789000195';
   Writeln(cnpj.Formatado);     // Imprime 12.345.678/0001-95
-  cnpj := '1234567800195';     // Lança uma exceção, pois o número está incorreto.
+  cnpj := '1234567800195';     // Lança uma exceção, pois o número está incorreto (falta um dígito).
   cnpj := '12.345.6780001-95'; // Lança uma exceção, pois faltam caracteres de formatação.
   cnpj := '123456789X00195';   // Lança uma exceção, pois há uma letra na string.
 end;
