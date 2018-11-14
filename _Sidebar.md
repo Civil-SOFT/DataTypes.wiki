@@ -6,3 +6,5 @@
 [Constantes](https://github.com/Civil-SOFT/DataTypes/wiki/CPF---Constantes)
 * [CNPJ](https://github.com/Civil-SOFT/DataTypes/wiki/CNPJ---Vis%C3%A3o-Geral)<br>
 [Propriedades](https://github.com/Civil-SOFT/DataTypes/wiki/CNPJ---Propriedades)
+[Métodos](https://github.com/Civil-SOFT/DataTypes/wiki/CNPJ---M%C3%A9todos)
+[Operadores](https://github.com/Civil-SOFT/DataTypes/wiki/CNPJ---Operadores)
