@@ -10,7 +10,7 @@
 ***Valor***: string contento apenas a parte que corresponde ao número do CNPJ.<br>
 ***Exceções***: classe> ECNPJ, código(s): ceStringCNPJInvalida.<br>
 O número representado por esta propriedade não contém nem a parte referente a filial nem os dígitos verificadores. Caso seu valor seja alterado, o valor referente ao dígito verificador é automaticamente atualizado para refletir o novo número.<br>
-Outra verificação realizada é quanto a parte referente a filial. Se seu valor for igual a zero, ele é automaticamente alterado para 0001.
+Outra verificação realizada é quanto a parte referente a filial. Se seu valor for igual a zero, ele é automaticamente alterado para 0001.<br>
 Ex.:<br>
 ```
 var
