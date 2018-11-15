@@ -72,7 +72,7 @@ end;
 ***
 5. <a name="formatado"></a><code>function Formatado: AnsiString;</code><br>
 ***Acesso***: somente leitura.<br>
-***Valor***: string contendo o número do CNPJ completo no formato 00.000.000/0000-00.
+***Valor***: string contendo o número do CNPJ completo no formato 00.000.000/0000-00.<br>
 ***Exceções***: nenhuma.<br>
 ```
 var
