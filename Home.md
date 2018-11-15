@@ -14,3 +14,4 @@ Estão implementados os seguintes tipos:
 [Operadores](https://github.com/Civil-SOFT/DataTypes/wiki/CNPJ---Operadores)<br>
 [Constantes](https://github.com/Civil-SOFT/DataTypes/wiki/CNPJ---Constantes)
 * [Telefone](https://github.com/Civil-SOFT/DataTypes/wiki/Telefone---Vis%C3%A3o-Geral)
+[Propriedades](https://github.com/Civil-SOFT/DataTypes/wiki/Telefone---Propriedades)
