@@ -9,4 +9,5 @@
 [Métodos](https://github.com/Civil-SOFT/DataTypes/wiki/CNPJ---M%C3%A9todos)<br>
 [Operadores](https://github.com/Civil-SOFT/DataTypes/wiki/CNPJ---Operadores)<br>
 [Constantes](https://github.com/Civil-SOFT/DataTypes/wiki/CNPJ---Constantes)
-* [Telefone](https://github.com/Civil-SOFT/DataTypes/wiki/Telefone---Vis%C3%A3o-Geral)
+* [Telefone](https://github.com/Civil-SOFT/DataTypes/wiki/Telefone---Vis%C3%A3o-Geral)<br>
+[Propriedades](https://github.com/Civil-SOFT/DataTypes/wiki/Telefone---Propriedades)
