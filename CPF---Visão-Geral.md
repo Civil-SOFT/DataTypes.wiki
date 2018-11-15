@@ -1,4 +1,4 @@
-### CPF
+### CPF v1.0.0 (Beta)
 O Cadastro de Pessoa Física é representado pela estrutura TCPF.
 
 `TCPF = record`
