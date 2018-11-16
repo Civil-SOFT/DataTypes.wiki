@@ -80,7 +80,7 @@ begin
 end;
 ```
 ***
-5. <a name="dddpadrao"></a><code>const TTelefone.DDDPadrao</code><br>
+6. <a name="dddpadrao"></a><code>const TTelefone.DDDPadrao</code><br>
 ***Acesso***: leitura e gravação.<br>
 ***Valor***: O valor inicial é ddd11.<br>
 ***Exceções***: nenhuma.<br>
@@ -94,6 +94,7 @@ begin
   Writeln(tel.Formatado); // Imprime (11) 1234-5678.
 
   tel := NULL_TELEFONE;
+
   TTelefone.DDDPadrao := ddd21;
   tel := '1234-5678';     // Número de telefone sem o DDD.
   Writeln(tel.Formatado); // Imprime (21) 1234-5678.
