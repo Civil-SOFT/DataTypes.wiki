@@ -3,6 +3,7 @@
 2. <a href="#parte1">Parte1</a>
 3. <a href="#parte2">Parte2</a>
 4. <a href="#tipo">Tipo</a>
+5. <a href="#dddpadrao">DDDPadrao</a>
 ***
 1. <a name="ddd"></a><code>var DDD: TDDD</code><br>
 ***Acesso***: leitura e gravação.<br>
@@ -76,5 +77,25 @@ var
 begin
   tel := '1112345678';
   Writeln(tel.Formatado); // Imprime (11) 1234-5678.
+end;
+```
+***
+5. <a name="dddpadrao"></a><code>const TTelefone.DDDPadrao</code><br>
+***Acesso***: leitura e gravação.<br>
+***Valor***: O valor inicial é ddd11.<br>
+***Exceções***: nenhuma.<br>
+Ex.:<br>
+```
+var
+  tel: TTelefone;
+begin
+  // O valor inicial de TTelefone.DDDPadrao é ddd11.
+  tel := '1234-5678';     // Número de telefone sem o DDD.
+  Writeln(tel.Formatado); // Imprime (11) 1234-5678.
+
+  tel := NULL_TELEFONE;
+  TTelefone.DDDPadrao := ddd21;
+  tel := '1234-5678';     // Número de telefone sem o DDD.
+  Writeln(tel.Formatado); // Imprime (21) 1234-5678.
 end;
 ```
