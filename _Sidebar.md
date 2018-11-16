@@ -11,4 +11,5 @@
 [Constantes](https://github.com/Civil-SOFT/DataTypes/wiki/CNPJ---Constantes)
 * [Telefone](https://github.com/Civil-SOFT/DataTypes/wiki/Telefone---Vis%C3%A3o-Geral)<br>
 [Tipos](https://github.com/Civil-SOFT/DataTypes/wiki/TTelefone---Tipos)<br>
-[Propriedades](https://github.com/Civil-SOFT/DataTypes/wiki/Telefone---Propriedades)
+[Propriedades](https://github.com/Civil-SOFT/DataTypes/wiki/Telefone---Propriedades)<br>
+[Métodos](https://github.com/Civil-SOFT/DataTypes/wiki/TTelefone---M%C3%A9todos)
