@@ -17,4 +17,5 @@ Estão implementados os seguintes tipos:
 [Tipos](https://github.com/Civil-SOFT/DataTypes/wiki/TTelefone---Tipos)<br>
 [Propriedades](https://github.com/Civil-SOFT/DataTypes/wiki/Telefone---Propriedades)<br>
 [Métodos](https://github.com/Civil-SOFT/DataTypes/wiki/TTelefone---M%C3%A9todos)<br>
-[Operadores](https://github.com/Civil-SOFT/DataTypes/wiki/TTelefone---Operadores)
+[Operadores](https://github.com/Civil-SOFT/DataTypes/wiki/TTelefone---Operadores)<br>
+[Constantes](https://github.com/Civil-SOFT/DataTypes/wiki/TTelefone---Constantes)
