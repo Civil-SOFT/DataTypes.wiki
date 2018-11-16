@@ -3,7 +3,8 @@
 2. <a href="#parte1">Parte1</a>
 3. <a href="#parte2">Parte2</a>
 4. <a href="#tipo">Tipo</a>
-5. <a href="#dddpadrao">DDDPadrao</a>
+5. <a href="#formatado">Formatado</a>
+6. <a href="#dddpadrao">DDDPadrao</a>
 ***
 1. <a name="ddd"></a><code>var DDD: TDDD</code><br>
 ***Acesso***: leitura e gravação.<br>
