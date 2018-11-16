@@ -81,7 +81,7 @@ begin
 end;
 ```
 ***
-6. <a name="dddpadrao"></a><code>const TTelefone.DDDPadrao</code><br>
+6. <a name="dddpadrao"></a><code>static TTelefone.DDDPadrao</code><br>
 ***Acesso***: leitura e gravação.<br>
 ***Valor***: O valor inicial é ddd11.<br>
 ***Exceções***: nenhuma.<br>
