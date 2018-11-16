@@ -1,4 +1,4 @@
-### CNPJ
+### CNPJ v1.0.0 (Beta)
 
 O Cadastro Nacional de Pessoa Jurídica é representado pela estrutura TCNPJ.<br>
 
