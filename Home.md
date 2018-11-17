@@ -19,3 +19,4 @@ Estão implementados os seguintes tipos:
 [Métodos](https://github.com/Civil-SOFT/DataTypes/wiki/TTelefone---M%C3%A9todos)<br>
 [Operadores](https://github.com/Civil-SOFT/DataTypes/wiki/TTelefone---Operadores)<br>
 [Constantes](https://github.com/Civil-SOFT/DataTypes/wiki/TTelefone---Constantes)
+* [E-mail](https://github.com/Civil-SOFT/DataTypes/wiki/Email---Vis%C3%A3o-Geral)
