@@ -1,5 +1,9 @@
 ### Telefone v1.0.0 (Beta)
-O número de telefone é representado pela estrutura. Nela estão organizadas as partes que formam um número de telefone válido: o DDD e o número em si.
+O número de telefone é representado pela estrutura <code>TTelefone</code>. Nela estão organizadas as partes que formam um número de telefone válido: o DDD e o número em si.<br>
+(11) 1234-5678<br>
+(11) 91234-5678<br>
+1234-5678<br>
+91234-5678
 
 <code>TTelefone = record</code>
 
