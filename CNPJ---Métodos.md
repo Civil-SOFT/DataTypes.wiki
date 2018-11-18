@@ -5,7 +5,7 @@
 ***
 1. <a name="calculardigito"></a><code>class function CalcularDigito(ACNPJ: AnsiString; out ADigito: AnsiString): Boolean;</code><br>
 <code>ACNPJ</code>: Número do CNPJ, com número da filial e sem o dígito verificador, com ou sem os dígitos de formatação. <br>
-<code>ADigito</code>: <br>
+<code>ADigito</code>: armazena o dígito verificador calculado pelo método, caso a operação seja bem-sucedida.<br>
 ***Resultado***: valor booleano se foi possível calcular o dígito (ACNPJ contém um CNPJ válido).<br>
 ***Exceções***: nenhuma.<br>
 Calcula o dígito verificador para um CNPJ válido (número e filial).<br>
