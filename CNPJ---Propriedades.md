@@ -30,7 +30,7 @@ end;
 2. <a name="filial"></a><code>property Filial: TNumeroFilialType</code><br>
 ***Acesso***: leitura e gravação.<br>
 ***Valor***: número que representa uma filial da empresa, que compartilham o mesmo número de CNPJ.<br>
-***Exceções***: nenhuma.
+***Exceções***: nenhuma.<br>
 Os valores aceitáveis para esta propriedade são quaisquer números entre 1 e 9999, conforme o formato do CNPJ especifica. Isso é garantido pelo tipo TNumeroFilialType.
 Ex.:<br>
 ```
